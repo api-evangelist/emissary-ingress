@@ -91,10 +91,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Emissary-Ingress Agentic Access](https://apis.io/agentic-access/emissary-ingress/emissary-ingress-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (3)
 
 The data models the API reads and writes.
 
+- [AuthService](https://apis.io/schemas/emissary-ingress/emissary-ingress-auth-service/)
+- [AuthServiceList](https://apis.io/schemas/emissary-ingress/emissary-ingress-auth-service-list/)
 - [Emissary-Ingress Mapping](https://apis.io/schemas/emissary-ingress/emissary-ingress-mapping/)
 
 #### JSON-LD (1)
@@ -150,7 +152,7 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.getambassador.io/products/api-gateway)
+- [Website](https://emissary-ingress.dev)
 - [Documentation](https://www.getambassador.io/docs/emissary/)
 - [Getting started](https://www.getambassador.io/docs/emissary/latest/topics/install/yaml-install)
 - [Pricing](https://www.gravitee.io/pricing)
